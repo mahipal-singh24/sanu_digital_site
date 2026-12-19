@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090817" />
+  <meta name="description" content="Sanu Digital Singing Hub — music production, singing, photography, videography, albums, design and digital services." />
+  <title>Sanu Digital Singing Hub | Your Dream Song, Our Creation</title>
+  <style>
+    :root{--bg:#070b18;--panel:rgba(13,20,39,.88);--panel2:rgba(20,29,52,.9);--gold:#ffd77a;--gold2:#ff9b45;--pink:#ff6cae;--cyan:#65ddff;--text:#f8fbff;--muted:#c1cce0;--line:rgba(190,218,255,.18);--radius:22px;--max:1180px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:transparent;min-height:100vh;color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}img{max-width:100%;display:block}button{font:inherit}.container{width:min(var(--max),calc(100% - 40px));margin:auto}.eyebrow{display:flex;color:var(--gold);font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.section{padding:86px 0}.section-head{max-width:720px;margin:0 auto 38px;text-align:center}.section-head h2{font-size:clamp(2rem,4vw,3rem);line-height:1.12;margin:10px 0 14px;letter-spacing:-.04em}.section-head p,.muted{color:var(--muted)}
+    .studio-backdrop{position:fixed;inset:0;z-index:0;background-image:linear-gradient(180deg,rgba(5,5,20,.52),rgba(6,8,28,.76) 42%,rgba(5,5,20,.88)),url("assets/studio-background.png");background-size:cover;background-position:center;background-attachment:fixed;transform:translateZ(0);filter:saturate(1.18) contrast(1.06)}
+    body > *:not(.studio-backdrop):not(.studio-atmosphere){position:relative;z-index:2}
+    .studio-backdrop:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 12% 18%,rgba(255,174,30,.18),transparent 32%),radial-gradient(ellipse at 82% 22%,rgba(60,80,255,.20),transparent 36%),linear-gradient(90deg,rgba(5,5,20,.16),transparent 48%,rgba(5,5,20,.20))}
+    .studio-atmosphere{position:fixed;inset:0;z-index:1;overflow:hidden;pointer-events:none}
+    .ambient{position:absolute;display:block;filter:drop-shadow(0 0 18px currentColor);opacity:.17;animation:studioFloat 12s ease-in-out infinite alternate;will-change:transform}
+    .ambient-light{top:13%;left:7%;font-size:clamp(2rem,5vw,4.5rem);color:#ffd77a;animation-duration:15s}
+    .ambient-mic{top:55%;left:2%;font-size:clamp(2.5rem,6vw,5rem);color:#ffbd68;animation-duration:18s;animation-delay:-5s}
+    .ambient-camera{top:24%;right:4%;font-size:clamp(2.4rem,6vw,5rem);color:#72dfff;animation-duration:16s;animation-delay:-3s}
+    .ambient-glow{right:13%;bottom:12%;font-size:clamp(2rem,5vw,4rem);color:#d18aff;animation-duration:20s;animation-delay:-8s}
+    .ambient-headphones{top:72%;right:8%;font-size:clamp(2rem,4vw,3.5rem);color:#ffcf57;animation-duration:17s;animation-delay:-4s}.ambient-instrument{top:42%;left:9%;font-size:clamp(2rem,4vw,3.5rem);color:#ff8a53;animation-duration:19s;animation-delay:-7s}.ambient-film{top:82%;left:48%;font-size:clamp(1.8rem,3.5vw,3rem);color:#67dfff;animation-duration:22s;animation-delay:-10s}
+    @keyframes studioFloat{0%{transform:translate3d(0,0,0) rotate(-8deg) scale(.92)}50%{transform:translate3d(18px,-24px,0) rotate(5deg) scale(1.04)}100%{transform:translate3d(-12px,18px,0) rotate(10deg) scale(.98)}}
+    @media(prefers-reduced-motion:reduce){.ambient{animation:none}.btn,.service-card,.gallery-item img{transition:none}}
+    .nav-wrap{position:sticky;top:0;z-index:20;background:rgba(5,10,23,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:-.03em}.brand-mark{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#170d25;font-size:1.35rem;box-shadow:0 0 25px #ffbd4c55}.brand span small{display:block;color:var(--muted);font-size:.65rem;letter-spacing:.12em;text-transform:uppercase}.nav-links{display:flex;align-items:center;gap:22px;color:#ded9f1;font-size:.9rem}.nav-links a:hover{color:var(--gold)}.nav-actions{display:flex;gap:10px}.menu-btn{display:none;background:transparent;color:white;border:1px solid var(--line);border-radius:12px;padding:9px 12px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 18px;border-radius:999px;font-weight:800;border:1px solid transparent;transition:.2s;cursor:pointer}.btn:hover{transform:translateY(-2px)}.btn-gold{background:linear-gradient(135deg,#ffe58b,#ffad25);color:#1c1020;box-shadow:0 9px 28px #ffb52b30}.btn-outline{border-color:#ffffff38;color:#fff;background:#ffffff08}.btn-wa{background:#20c76a;color:#041b0e}.btn-sm{padding:9px 14px;font-size:.84rem}
+    .hero{padding:72px 0 54px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center}.hero h1{font-size:clamp(2.8rem,6.5vw,5.7rem);line-height:.99;letter-spacing:-.065em;margin:15px 0 22px}.gradient-text{background:linear-gradient(100deg,#fff0a8 5%,#ffc43d 38%,#ff6fae 76%,#8eeaff);-webkit-background-clip:text;background-clip:text;color:transparent}.hero-copy{font-size:1.08rem;color:#c9c4dc;max-width:600px}.hero-buttons{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}.trust-row{display:flex;flex-wrap:wrap;gap:18px;color:#d8d3e8;font-size:.88rem}.trust-row span:before{content:'✦';color:var(--gold);margin-right:7px}.hero-visual{position:relative}.hero-card{border:1px solid rgba(255,215,122,.42);border-radius:30px;padding:13px;background:linear-gradient(145deg,rgba(255,255,255,.17),rgba(255,255,255,.04));box-shadow:0 30px 80px #0008;transform:rotate(1deg)}.hero-card img{width:100%;aspect-ratio:1.35;object-fit:cover;object-position:center;border-radius:20px;box-shadow:0 12px 45px rgba(0,0,0,.4)}.floating-note{position:absolute;bottom:-22px;left:-24px;padding:14px 18px;background:rgba(12,20,40,.94);backdrop-filter:blur(12px);border:1px solid #ffffff25;border-radius:16px;box-shadow:0 15px 40px #0008;font-weight:800}.floating-note b{color:var(--gold)}.glow{position:absolute;width:230px;height:230px;background:#ffb52b24;filter:blur(65px);z-index:-1;right:0;top:10%}
+    .strip{border-block:1px solid var(--line);background:#ffffff06}.strip-inner{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;padding:20px 0}.strip-item{text-align:center;color:#e6e1f3;font-weight:700;font-size:.92rem}.strip-item strong{display:block;color:var(--gold);font-size:1.25rem}
+    .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service-card{background:linear-gradient(145deg,rgba(20,31,56,.90),rgba(8,15,30,.92));backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:var(--radius);padding:25px;position:relative;overflow:hidden;transition:.25s}.service-card:hover{transform:translateY(-7px);border-color:var(--card-accent,#ffd45a);box-shadow:0 18px 45px #0008,0 0 24px color-mix(in srgb,var(--card-accent,#ffd45a) 25%,transparent)}
+    .service-card:nth-child(1){--card-accent:#ffd34d;background:linear-gradient(145deg,rgba(65,28,25,.92),rgba(17,13,34,.94))}.service-card:nth-child(2){--card-accent:#54dfff;background:linear-gradient(145deg,rgba(12,48,82,.92),rgba(15,15,40,.94))}.service-card:nth-child(3){--card-accent:#8bff70;background:linear-gradient(145deg,rgba(15,66,45,.92),rgba(10,23,34,.94))}.service-card:nth-child(4){--card-accent:#65a9ff;background:linear-gradient(145deg,rgba(18,37,88,.92),rgba(15,15,40,.94))}.service-card:nth-child(5){--card-accent:#ffbd52;background:linear-gradient(145deg,rgba(75,39,17,.92),rgba(25,15,35,.94))}.service-card:nth-child(6){--card-accent:#ff5e75;background:linear-gradient(145deg,rgba(77,20,39,.92),rgba(24,13,36,.94))}.service-card .service-icon{background:color-mix(in srgb,var(--card-accent,#ffd34d) 18%,transparent);color:var(--card-accent,#ffd34d)}.service-card .price-row b{color:var(--card-accent,#ffd34d)}.service-card .price-list{border-color:color-mix(in srgb,var(--card-accent,#ffd34d) 28%,transparent)}.service-icon{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:#ffcf4a18;color:var(--gold);font-size:1.6rem;margin-bottom:16px}.service-card h3{font-size:1.25rem;margin:0 0 8px}.service-card p{color:var(--muted);font-size:.93rem;min-height:48px;margin:0 0 18px}.price-list{border-top:1px solid var(--line);padding-top:13px;display:grid;gap:8px}.price-row{display:flex;justify-content:space-between;gap:10px;color:#e9e5f4;font-size:.88rem}.price-row b{color:var(--gold);white-space:nowrap}.price-note{font-size:.76rem;color:#9892ae;margin-top:13px}
+    .feature{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.feature-image{border-radius:26px;overflow:hidden;border:1px solid var(--line);min-height:350px;background:#17132d}.feature-image img{width:100%;height:100%;min-height:350px;object-fit:cover}.feature-copy h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.1;letter-spacing:-.04em;margin:10px 0 16px}.check-list{padding:0;list-style:none;display:grid;gap:11px;margin:22px 0}.check-list li:before{content:'✓';color:#101020;background:var(--gold);font-weight:900;border-radius:50%;display:inline-grid;place-items:center;width:22px;height:22px;margin-right:10px;font-size:.8rem}
+    .playlist-tabs{display:flex;justify-content:center;gap:10px;margin-bottom:25px}.tab{border:1px solid var(--line);background:#ffffff08;color:#ddd8ed;padding:11px 20px;border-radius:999px;cursor:pointer;font-weight:800}.tab.active{background:var(--gold);color:#1a1020;border-color:var(--gold)}.playlist-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.video-card{background:var(--panel);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:18px;overflow:hidden}.video-frame{aspect-ratio:16/9;background:linear-gradient(135deg,#29204c,#11101e);display:grid;place-items:center;color:var(--gold);font-size:2rem}.video-frame iframe{width:100%;height:100%;border:0}.video-info{padding:15px}.video-info h3{font-size:1rem;margin:0 0 5px}.video-info p{font-size:.83rem;color:var(--muted);margin:0}.playlist-help{text-align:center;color:var(--muted);font-size:.85rem;margin-top:22px}
+    .gallery-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;grid-template-rows:190px 190px;gap:14px}.gallery-item{border-radius:18px;overflow:hidden;position:relative;background:#201a3a}.gallery-item:first-child{grid-row:span 2}.gallery-item img{width:100%;height:100%;object-fit:cover;transition:.4s}.gallery-item:hover img{transform:scale(1.05)}.gallery-item span{position:absolute;left:14px;bottom:13px;background:#090817c9;padding:7px 12px;border-radius:999px;font-size:.82rem;font-weight:800}
+    .contact-panel{background:linear-gradient(120deg,rgba(22,37,65,.96),rgba(9,18,36,.96) 60%,rgba(40,25,56,.95));backdrop-filter:blur(14px);border:1px solid #ffffff20;border-radius:28px;padding:38px;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.contact-panel h2{font-size:clamp(2rem,4vw,3rem);line-height:1.1;margin:10px 0}.contact-actions{display:flex;flex-wrap:wrap;gap:11px;margin-top:22px}.contact-details{display:grid;gap:14px}.detail{padding:15px 17px;border:1px solid var(--line);border-radius:15px;background:rgba(255,255,255,.07);backdrop-filter:blur(10px)}.detail small{display:block;color:var(--muted);font-size:.75rem;text-transform:uppercase;letter-spacing:.1em}.detail b{font-size:1.02rem}.map-box{margin-top:20px;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#141126}.map-box iframe{width:100%;height:230px;border:0;display:block;filter:grayscale(.3) invert(.9) hue-rotate(220deg)}
+    footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:.88rem}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}.social-links{display:flex;gap:15px}.social-links a:hover{color:var(--gold)}.edit-tip{font-size:.8rem;color:#a9a2bf;margin-top:16px}
+    @media(max-width:900px){.nav-links{display:none;position:absolute;top:76px;left:0;right:0;padding:18px 24px 24px;background:#100e21;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.nav-links.open{display:flex}.menu-btn{display:block}.nav-actions .btn-outline{display:none}.hero-grid,.feature,.contact-panel{grid-template-columns:1fr}.hero-visual{max-width:680px;margin:8px auto 15px}.services-grid{grid-template-columns:repeat(2,1fr)}.playlist-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:600px){.container{width:min(100% - 28px,var(--max))}.nav{height:68px}.nav-links{top:68px}.brand{font-size:.9rem}.nav-actions .btn{padding:9px 12px;font-size:.78rem}.hero{padding:52px 0 40px}.hero h1{font-size:clamp(2.7rem,14vw,4.4rem)}.hero-copy{font-size:1rem}.floating-note{left:8px;bottom:-24px}.strip-inner{grid-template-columns:repeat(2,1fr);gap:18px}.section{padding:65px 0}.services-grid,.playlist-grid{grid-template-columns:1fr}.service-card p{min-height:0}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:170px 140px 140px}.gallery-item:first-child{grid-column:span 2;grid-row:auto}.contact-panel{padding:25px 20px}.contact-actions .btn{width:100%}.playlist-tabs{flex-wrap:wrap}}
+  </style>
+</head>
+<body>
+  <div class="studio-backdrop" aria-hidden="true"></div>
+  <div class="studio-atmosphere" aria-hidden="true">
+    <span class="ambient ambient-light">✦</span>
+    <span class="ambient ambient-mic">🎙</span>
+    <span class="ambient ambient-camera">📷</span>
+    <span class="ambient ambient-glow">✧</span>
+    <span class="ambient ambient-headphones">🎧</span>
+    <span class="ambient ambient-instrument">🎸</span>
+    <span class="ambient ambient-film">🎬</span>
+  </div>
+  <div class="nav-wrap"><nav class="nav container" aria-label="Main navigation">
+    <a class="brand" href="#home"><span class="brand-mark">♫</span><span>SANU DIGITAL<small>Singing Hub & Creative Studio</small></span></a>
+    <div class="nav-links" id="navLinks"><a href="#home">Home</a><a href="#services">Services & Prices</a><a href="#music">Music</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></div>
+    <div class="nav-actions"><a class="btn btn-outline btn-sm" href="tel:+917835907320">☎ Call Us</a><a class="btn btn-gold btn-sm" href="https://wa.me/917835907320" target="_blank" rel="noopener">WhatsApp</a><button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button></div>
+  </nav></div>
+
+  <main>
+    <section class="hero" id="home"><div class="container ">
+      <div><div class="eyebrow">Music • Media • Digital Services</div><h1>Sanu Digital<br><span class="gradient-text">Singing Hub & Creative studio</span></h1><p class="hero-copy">From your first melody to your special moments — we bring music, photography, videos and creative digital services together in one place.</p>
+        <div class="hero-buttons"><a class="btn btn-gold" href="#services">Explore Services <span>→</span></a><a class="btn btn-outline" href="https://wa.me/917835907320?text=Hello%20Sanu%20Digital%20Singing%20Hub%2C%20I%20want%20to%20know%20more." target="_blank" rel="noopener">✆ Chat on WhatsApp</a></div>
+        <div class="trust-row"><span>Custom song creation</span><span>Photo & video studio</span><span>Creative digital solutions</span></div>
+      </div>
+      
+    </div></section>
+    <div class="strip"><div class="container strip-inner"><div class="strip-item"><strong>01</strong>Music & Singing</div><div class="strip-item"><strong>02</strong>Photography & Video</div><div class="strip-item"><strong>03</strong>Design & Albums</div><div class="strip-item"><strong>04</strong>Online Digital Help</div></div></div>
+
+    <section class="section" id="services"><div class="container"><div class="section-head"><div class="eyebrow">What we do</div><h2>Creative services, <span class="gradient-text">all in one place.</span></h2><p>Choose a service and contact us for a customised quote. Prices below are sample starting rates and can be changed to match your actual business pricing.</p></div>
+      <div class="services-grid">
+        <article class="service-card"><div class="service-icon">🎙️</div><h3>Music & Singing</h3><p>Personalised songs, lyrics, vocals and music production for every occasion.</p><div class="price-list"><div class="price-row"><span>Custom song production</span><b>₹2,999+</b></div><div class="price-row"><span>Lyrics writing</span><b>₹799+</b></div><div class="price-row"><span>Vocal recording</span><b>₹999+</b></div><div class="price-row"><span>Song mixing & mastering</span><b>₹1,499+</b></div></div><div class="price-note">Final quote depends on song length, singers and production needs.</div></article>
+        <article class="service-card"><div class="service-icon">📸</div><h3>Photography & Videography</h3><p>Capture weddings, events, portraits and your most important memories.</p><div class="price-list"><div class="price-row"><span>Portrait session</span><b>₹1,499+</b></div><div class="price-row"><span>Event photography</span><b>₹4,999+</b></div><div class="price-row"><span>Pre-wedding shoot</span><b>₹7,999+</b></div><div class="price-row"><span>Event videography</span><b>₹5,999+</b></div></div><div class="price-note">Travel, duration, crew and deliverables affect the final price.</div></article>
+        <article class="service-card"><div class="service-icon">🎨</div><h3>Photo & Design</h3><p>Polished photo edits and eye-catching designs for people and businesses.</p><div class="price-list"><div class="price-row"><span>Photo editing</span><b>₹99+</b></div><div class="price-row"><span>Poster / banner design</span><b>₹299+</b></div><div class="price-row"><span>Invitation card design</span><b>₹399+</b></div><div class="price-row"><span>Social media creative</span><b>₹199+</b></div></div><div class="price-note">Bulk and customised design packages available.</div></article>
+        <article class="service-card"><div class="service-icon">📖</div><h3>Photo Album Services</h3><p>Beautifully designed albums for weddings, family celebrations and events.</p><div class="price-list"><div class="price-row"><span>Digital album design</span><b>₹999+</b></div><div class="price-row"><span>Wedding album</span><b>₹2,999+</b></div><div class="price-row"><span>Family / event album</span><b>₹1,999+</b></div><div class="price-row"><span>Album printing</span><b>On request</b></div></div><div class="price-note">Printing price depends on size, sheets and finish.</div></article>
+        <article class="service-card"><div class="service-icon">🎬</div><h3>Video Services</h3><p>Engaging reels, status videos, lyric videos and promotional edits.</p><div class="price-list"><div class="price-row"><span>Short reel edit</span><b>₹499+</b></div><div class="price-row"><span>Video editing</span><b>₹999+</b></div><div class="price-row"><span>Lyrics video</span><b>₹1,499+</b></div><div class="price-row"><span>Promotional video</span><b>₹2,499+</b></div></div><div class="price-note">Rates depend on footage length, effects and revisions.</div></article>
+        <article class="service-card"><div class="service-icon">🏛️</div><h3>Online Government Services</h3><p>Assistance with online forms, document updates and citizen services.</p><div class="price-list"><div class="price-row"><span>Online form assistance</span><b>₹100+</b></div><div class="price-row"><span>Document application help</span><b>₹150+</b></div><div class="price-row"><span>Correction / update assistance</span><b>₹150+</b></div><div class="price-row"><span>Other online services</span><b>On request</b></div></div><div class="price-note">Official department fees, if any, are extra. Approval is decided by the relevant authority.</div></article>
+      </div>
+    </div></section>
+
+    <section class="section" id="about"><div class="container feature"><div class="feature-image"><img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=1200&q=85" alt="Professional music recording studio microphone and mixing equipment" loading="lazy"></div><div class="feature-copy"><div class="eyebrow">A creative studio for your ideas</div><h2>Every occasion deserves a <span class="gradient-text">beautiful creation.</span></h2><p class="muted">Whether you want a song made just for you, a memorable event captured, a creative video or help with a digital task, Sanu Digital Singing Hub is here to help turn your idea into a finished result.</p><ul class="check-list"><li>Personalised service and friendly support</li><li>Creative work for celebrations and businesses</li><li>Multiple services under one roof</li><li>Clear pricing before work begins</li></ul><a class="btn btn-gold" href="#contact">Discuss your project →</a></div></div></section>
+
+    <section class="section" id="music"><div class="container"><div class="section-head"><div class="eyebrow">Watch & listen</div><h2>Our <span class="gradient-text">YouTube playlist.</span></h2>
+      <!-- <p>Add your own YouTube video and Shorts links in the simple playlist settings near the bottom of this HTML file.</p> -->
+    </div>
+      <div class="playlist-tabs"><button class="tab active" data-list="videos">▶ YouTube Videos</button><button class="tab" data-list="shorts">▣ YouTube Shorts</button></div><div class="playlist-grid" id="playlistGrid"></div>
+      <!-- <p class="playlist-help">Replace the sample video IDs in the <b>PLAYLIST SETTINGS</b> section of index.html with your YouTube video IDs.</p> -->
+    </div></section>
+    
+
+    <section class="section" id="gallery"><div class="container"><div class="section-head"><div class="eyebrow">A glimpse of our work</div><h2>Ideas made <span class="gradient-text">visual.</span></h2><p>Sample imagery to give your website a polished look. Replace these photos with your own work whenever you're ready.</p></div>
+      <div class="gallery-grid">
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=1100&q=85" alt="Singer performing on stage" loading="lazy"><span>Music & Performance</span></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=700&q=85" alt="Wedding photography" loading="lazy"><span>Wedding Moments</span></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=700&q=85" alt="Video camera equipment" loading="lazy"><span>Video Production</span></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1545235617-9465d2a55698?auto=format&fit=crop&w=700&q=85" alt="Creative graphic design workspace" loading="lazy"><span>Creative Design</span></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=700&q=85" alt="Audio production studio" loading="lazy"><span>Studio Production</span></div>
+      </div>
+    </div></section>
+
+    <section class="section" id="contact"><div class="container"><div class="contact-panel"><div><div class="eyebrow">Let's create something together</div><h2>Have a project in mind?</h2><p class="muted">Call us for a quick conversation or send your requirements on WhatsApp. We'll get back to you with the next steps and a clear quote.</p><div class="contact-actions"><a class="btn btn-gold" href="tel:+917835907320">☎ Call 7835907320</a><a class="btn btn-wa" href="https://wa.me/917835907320?text=Hello%20Sanu%20Digital%20Singing%20Hub%2C%20I%20am%20interested%20in%20your%20services." target="_blank" rel="noopener">◉ WhatsApp Us</a></div></div>
+        <div class="contact-details"><div class="detail"><small>Phone / Call directly</small><b>+91 78359 07320</b></div><div class="detail"><small>WhatsApp</small><b>Chat with Sanu Digital Singing Hub</b></div><div class="detail"><small>Studio / Service location</small><b id="addressText">Your Home Address, Delhi, India</b><p class="edit-tip">Temporary address placeholder — edit it in the CONTACT SETTINGS section in the HTML.</p></div></div>
+      </div><div class="map-box"><iframe id="mapFrame" title="Map showing temporary business location" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=35%2F378,+Block+35,+Himmatpuri,+Trilokpuri,+New+Delhi,+Delhi,+110091,+India&t=&z=12&ie=UTF8&iwloc=&output=embed"></iframe></div>
+      <!-- <p class="edit-tip">Location currently shows Delhi as a temporary map view. Add your full address in the settings below to update the map.</p> -->
+    </div></section>
+  </main>
+  <footer><div class="container footer-inner"><div>© <span id="year"></span> <b>Sanu Digital Singing Hub</b>. All rights reserved.</div><div class="social-links"><a href="#home">Back to top ↑</a><a href="tel:+917835907320">Call</a><a href="https://wa.me/917835907320" target="_blank" rel="noopener">WhatsApp</a></div></div></footer>
+
+  <script>
+    // ===================== PLAYLIST SETTINGS =====================
+    // Replace each id with the letters/numbers after v= in a YouTube URL.
+    // For Shorts, use the ID after /shorts/ in the YouTube Shorts URL.
+    const PLAYLISTS = {
+      videos: [
+        { id: "4OVxlBVz_sw", title: "तेरी खूबसूरती में खो गया ❤️"},
+        { id: "0ZUJeUTHkws", title: "Bholenath Shambhoo 🔱 Har Har Mahadev"},
+        { id: "hW91k_S8rFM", title: "Sanson Ki Is Ley Mein ❤️"}
+      ],
+      shorts: [
+        { id: "aqz-KE-bpKQ", title: "Featured YouTube Short", description: "Replace with your own YouTube Shorts ID." },
+        { id: "jNQXAC9IVRw", title: "Singing moment", description: "Add a short performance or reel here." },
+        { id: "LXb3EKWsInQ", title: "Quick studio clip", description: "Show a quick highlight from your work." }
+      ]
+    };
+
+    // ===================== CONTACT SETTINGS =====================
+    // Change this address later. Keep country/city in the address for map accuracy.
+    const BUSINESS_ADDRESS = "35/378,Block35,Himmatpuri,Trilokpuri,NewDelhi,Delhi,110091,India"; // Example: "House no., Street, Area, City, State, India"
+
+    const grid = document.getElementById('playlistGrid');
+    function renderPlaylist(type) {
+      grid.innerHTML = PLAYLISTS[type].map(item => `
+        <article class="video-card">
+          <div class="video-frame"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(item.id)}" title="${item.title.replace(/"/g,'&quot;')}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+          <div class="video-info"><h3>${item.title}</h3><p>${item.description}</p></div>
+        </article>`).join('');
+    }
+    document.querySelectorAll('.tab').forEach(tab => tab.addEventListener('click', () => {
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      tab.classList.add('active'); renderPlaylist(tab.dataset.list);
+    }));
+    renderPlaylist('videos');
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('addressText').textContent = BUSINESS_ADDRESS === 'Delhi, India' ? 'Your Home Address (temporary), Delhi, India' : BUSINESS_ADDRESS;
+    document.getElementById('mapFrame').src = 'https://maps.google.com/maps?q=' + encodeURIComponent(BUSINESS_ADDRESS) + '&t=&z=14&ie=UTF8&iwloc=&output=embed';
+    document.getElementById('menuBtn').addEventListener('click', () => document.getElementById('navLinks').classList.toggle('open'));
+    document.querySelectorAll('#navLinks a').forEach(a => a.addEventListener('click', () => document.getElementById('navLinks').classList.remove('open')));
+  </script>
+</body>
+</html>
